@@ -29,10 +29,10 @@
 
 ### 👨‍💻 Sobre mim
 
-- 🔭 Atualmente trabalhando em: **[Nome do seu projeto atual](https://github.com)**
-- 🌱 Estudando e aprimorando conhecimentos em: **Arquitetura de Software, Cloud e IA**
-- 💬 Pergunte-me sobre: **JavaScript, TypeScript, React, Node.js e bancos de dados**
-- ⚡ Curiosidade: **Adoro resolver problemas complexos e automatizar tarefas repetitivas**
+- 🔭 Atualmente trabalhando em: **[]()**
+- 🌱 Estudando e aprimorando conhecimentos em: **Desenvolvimento de sistemas web e o uso de IA**
+- 💬 Pergunte-me sobre: **Html, CSS, JavaScript e GitHub**
+- ⚡ Curiosidade: **Desenvolvo desde Fevereiro de 2026**
 
 ---
 
