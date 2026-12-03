@@ -14,14 +14,11 @@
 
 <!-- Badges de Contato / Redes Sociais -->
 <div align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:seuemail@exemplo.com">
+  <a href="mailto:arthursouzalgl@gmail.com">
     <img src="https://shields.io" alt="Gmail"/>
   </a>
-  <a href="https://seuportfolio.com" target="_blank">
-    <img src="https://shields.io" alt="Portfólio"/>
+  <a href="https://github.com" target="_blank">
+    <img src="https://shields.io" alt="GitHub"/>
   </a>
 </div>
 
@@ -32,6 +29,7 @@
 - 🔭 Atualmente trabalhando em: **[]()**
 - 🌱 Estudando e aprimorando conhecimentos em: **Desenvolvimento de sistemas web e o uso de IA**
 - 💬 Pergunte-me sobre: **Html, CSS, JavaScript e GitHub**
+- 📫 Como falar comigo: **arthursouzalgl@gmail.com**
 - ⚡ Curiosidade: **Desenvolvo desde Fevereiro de 2026**
 
 ---
@@ -60,7 +58,6 @@
 
 ### 📊 Estatísticas do GitHub
 
-<!-- Lembre-se de trocar "SEU-USUARIO" pelo seu username real do GitHub -->
 <div align="center">
   <img height="180em" src="https://vercel.app"/>
   <img height="180em" src="https://vercel.app"/>
@@ -68,7 +65,7 @@
 
 <br/>
 
-<!-- Gráfico de Contribuições (Snake Animation ou Activity Graph) -->
+<!-- Gráfico de Contribuições -->
 <div align="center">
   <img width="100%" src="https://vercel.app" />
 </div>
